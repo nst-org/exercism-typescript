@@ -67,6 +67,8 @@ describe('Bank Account', () => {
 
   xit('close already closed account throws error', () => {
     const account = new BankAccount()
+    account.open()
+    account.close()
     expect(() => {
       account.close()
     }).toThrow(ValueError)
