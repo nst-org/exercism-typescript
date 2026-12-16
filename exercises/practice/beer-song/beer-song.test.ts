@@ -17,6 +17,13 @@ Take it down and pass it around, no more bottles of beer on the wall.
     expect(verse(1)).toEqual(expected)
   })
 
+  xit('handles 2 bottles', () => {
+    const expected = `2 bottles of beer on the wall, 2 bottles of beer.
+Take one down and pass it around, 1 bottle of beer on the wall.
+`
+    expect(verse(2)).toEqual(expected)
+  })
+
   xit('handles 0 bottles', () => {
     const expected = `No more bottles of beer on the wall, no more bottles of beer.
 Go to the store and buy some more, 99 bottles of beer on the wall.
