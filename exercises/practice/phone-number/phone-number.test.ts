@@ -77,25 +77,24 @@ describe('Phone Number', () => {
       )
     })
 
-    xit('invalid if area code starts with 0 on valid 11-digit number', () => {
+    xit('invalid if area code starts with 0 on 11-digit number starting with 1', () => {
       expect(() => clean('1 (023) 456-7890')).toThrow(
         new Error('Area code cannot start with zero')
       )
     })
 
-    xit('invalid if area code starts with 1 on valid 11-digit number', () => {
+    xit('invalid if area code starts with 1 on 11-digit number starting with 1', () => {
       expect(() => clean('1 (123) 456-7890')).toThrow(
         new Error('Area code cannot start with one')
       )
     })
-
-    xit('invalid if exchange code starts with 0 on valid 11-digit number', () => {
+    xit('invalid if exchange code starts with 0 on 11-digit number starting with 1', () => {
       expect(() => clean('1 (223) 056-7890')).toThrow(
         new Error('Exchange code cannot start with zero')
       )
     })
 
-    xit('invalid if exchange code starts with 1 on valid 11-digit number', () => {
+    xit('invalid if exchange code starts with 1 on 11-digit number starting with 1', () =>{
       expect(() => clean('1 (223) 156-7890')).toThrow(
         new Error('Exchange code cannot start with one')
       )
