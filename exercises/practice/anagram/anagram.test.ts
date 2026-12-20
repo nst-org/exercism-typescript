@@ -126,7 +126,7 @@ describe('Anagram', () => {
 
   xit('words are not anagrams of themselves even if letter case is completely different', () => {
     const subject = new Anagram('BANANA')
-    const matches = subject.matches('Banana')
+    const matches = subject.matches('banana')
     const expected = []
 
     expect(areSetsEqual(new Set(expected), new Set(matches))).toEqual(true)
